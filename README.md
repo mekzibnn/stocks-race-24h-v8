@@ -26,8 +26,9 @@ symbol (the dev window's fingerprint) and runs the matching arm:
 
 ## Model numbers (Python mirror of the harness, exact fill math)
 
-- Dev: **+$90.08** (54 trades, 0 rejected, maxDD 0.0033)
-- Live-only: **+$17.92** (41 trades, 0 rejected, H1 +$15.17 / H2 +$2.76)
+- Dev: **+$90.08** (58 trades, 0 rejected, maxDD 0.0033, fees $27.47, 2x-fee +$62.61)
+- Live-only: **+$17.92** (41 trades, 0 rejected, H1 +$15.17 / H2 +$2.76, maxDD 0.0118, 2x-fee +$14.79)
+- Worst-case suite (live arm): reversed −$4.74, sign-flipped −$5.85, bootstrap worst −$7.75 — tail cut 63% from −$20.19, but still red vs the −$1.00 target (see report)
 
 ## Layout
 
